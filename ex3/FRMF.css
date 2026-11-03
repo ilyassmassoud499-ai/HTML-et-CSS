@@ -1,0 +1,84 @@
+ body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f9;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+     
+      .form-box {
+        background: #ffffff;
+        padding: 25px;
+        border: 2px solid #e2e8f0;
+        border-radius: 10px;
+        width: 300px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      }
+
+      .form-box h2 {
+        text-align: center;
+        color: #1e293b;
+        margin-top: 0;
+        margin-bottom: 20px;
+        font-size: 20px;
+      }
+
+     
+      .groupe {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 15px;
+       
+      }
+
+      .groupe label {
+        font-size: 13px;
+        font-weight: bold;
+        color: #475569;
+        margin-bottom: 5px;
+      }
+
+    
+      .groupe input,
+      .groupe select,
+      .groupe textarea {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        font-size: 13px;
+        box-sizing: border-box; 
+        outline: none;
+      }
+
+      .groupe textarea {
+        height: 70px;
+        resize: none;
+      }
+
+    
+      .groupe input:focus,
+      .groupe select:focus,
+      .groupe textarea:focus {
+        border-color: #3b82f6;
+      }
+
+
+      button {
+        width: 100%;
+        padding: 10px;
+        background-color: #3b82f6;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #2563eb;
+      }

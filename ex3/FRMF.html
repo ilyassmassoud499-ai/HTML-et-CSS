@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulaire</title>
+    <link rel="stylesheet" href="FRMF.css">
+  </head>
+  <body>
+
+    <div class="form-box">
+      <form action="" method="post">
+        <h2>Formulaire</h2>
+
+        <div class="groupe">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder=" nom" />
+        </div>
+
+        <div class="groupe">
+          <label for="prenom">Prénom</label>
+          <input type="text" id="prenom" name="prenom" placeholder=" prénom" />
+        </div>
+
+        <div class="groupe">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="email" />
+        </div>
+
+        <div class="groupe">
+          <label for="sujet">Sujet</label>
+          <select id="sujet" name="sujet">
+            <option value="question">Question</option>
+            <option value="probleme">Problème</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+
+        <div class="groupe">
+          <label for="message">Message</label>
+          <textarea id="message" name="message">Écris le message ici</textarea>
+        </div>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </div>
+
+  </body>
+</html>
