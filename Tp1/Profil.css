@@ -1,0 +1,99 @@
+:root {
+  /*hero-container*/
+  --display-hero-container: flex;
+  --justify-content-hero-container: column;
+  --align-items-hero-container: center;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+section.card-container {
+    background-color: rgb(242, 242, 242);
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: auto;
+    padding: 20px 30px;
+    border-radius: 20px;
+}
+
+/*hero-style*/
+
+section.hero-container {
+  display: var(--display-hero-container);
+  flex-direction: column;
+  justify-content: var(--justify-content-hero-container);
+  align-items: var(--align-items-hero-container);
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  left: 0;
+}
+.enligne{
+  right: 40px;
+}
+
+.img {
+    width: 50%;
+}
+.img img {
+  width: 80%;
+  object-fit: cover;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  border: 5px solid white;
+}
+
+.hero-content {
+  font-size: 20px;
+  text-align: center;
+}
+.s-title {
+  color: rgb(92, 117, 220);
+}
+
+/*hero project */
+
+section.hero-project {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  font-size: 20px;
+  text-transform: capitalize;
+}
+
+/*hero button*/
+
+section.hero-button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+section.hero-button button {
+  padding: 10px 30px;
+  border-radius: 10px;
+  font-size: 20px;
+  text-transform: capitalize;
+}
+
+.btn-p button {
+  background-color: rgb(92, 117, 220);
+  color: white;
+}
+.btn-p button:hover {
+  background-color: white;
+  color: black;
+}
+
+.btn-s button:hover {
+  background-color: rgb(92, 117, 220);
+  color: white;
+}
